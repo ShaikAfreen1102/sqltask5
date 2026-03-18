@@ -1,4 +1,4 @@
-## 📌 SQL Assignment – Day 7
+## 📌 SQL Assignment
 
 ### 📅 Date: 18/03/2026 (Wednesday)
 
